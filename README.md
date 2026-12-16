@@ -9,7 +9,7 @@
 
 I build scalable test automation frameworks and shift-left quality gates across **banking**, **retail e-commerce**, and **healthcare** platforms — currently at **PNC Bank**, and previously across **Tailored Brands**, **BCBS**, **Target**, **Comerica Bank**, and **Genpact**.
 
-- 🧪 **12.2+ years** in Quality Engineering: Playwright (TypeScript/JavaScript), Selenium WebDriver, Cypress, TestNG, JUnit, Jest
+- 🧪 **10+ years** in Quality Engineering: Playwright (TypeScript/JavaScript), Selenium WebDriver, Cypress, TestNG, JUnit, Jest
 - 🔌 **API & Backend Validation:** REST Assured, GraphQL, Postman, SOAP UI, Zod runtime contract schemas
 - 🚀 **CI/CD & DevOps:** GitHub Actions (parallel sharding), Jenkins, Azure DevOps, Docker, Git
 - ⚡ **Non-Functional Quality:** k6 performance/SLA load testing (`p95 < 300ms`), `@axe-core/playwright` WCAG 2.1 AA accessibility checks
