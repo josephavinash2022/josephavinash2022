@@ -1,8 +1,8 @@
-<h1 align="center">Hi, I'm Joseph Avinash Reddy Yeruva 👋</h1>
+<h1 align="center">Hi, I'm Avinash Reddy Yeruva 👋</h1>
 <h3 align="center">Senior QA Automation Engineer / SDET · Playwright · TypeScript · API &amp; CI/CD</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/avinash-reddy-/"><img src="https://img.shields.io/badge/LinkedIn-Joseph%20Avinash-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/avinash-reddy-/"><img src="https://img.shields.io/badge/LinkedIn-Avinash%20Reddy-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://josephavinash2022.github.io"><img src="https://img.shields.io/badge/Portfolio-josephavinash2022.github.io-2563EB?logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <img src="https://img.shields.io/badge/Location-Dallas%2C%20TX-555" alt="Location">
 </p>
