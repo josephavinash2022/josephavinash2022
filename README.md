@@ -24,9 +24,9 @@ I build scalable test automation frameworks and shift-left quality gates across 
 | [**System & Test Architecture Notes**](https://github.com/josephavinash2022/Joseph_Challange/blob/main/docs/ARCHITECTURE.md) | Architectural trade-offs, Mermaid CI pipeline diagram, `storageState` auth reuse, `/api/test/reset` isolation & failure triage script | Mermaid · Playwright · CI/CD |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/josephavinash2022/Joseph_Challange/main/finpay-quality-platform/docs/screenshots/01_banking_dashboard.png" width="265" alt="FinPay Banking Dashboard">
-  <img src="https://raw.githubusercontent.com/josephavinash2022/Joseph_Challange/main/finpay-quality-platform/docs/screenshots/02_retail_checkout.png" width="265" alt="FinPay Retail Checkout">
-  <img src="https://raw.githubusercontent.com/josephavinash2022/Joseph_Challange/main/finpay-quality-platform/docs/screenshots/03_transaction_ledger.png" width="265" alt="FinPay Transaction Ledger">
+  <img src="https://raw.githubusercontent.com/josephavinash2022/josephavinash2022.github.io/main/files/01_banking_dashboard.png" width="265" alt="FinPay Banking Dashboard">
+  <img src="https://raw.githubusercontent.com/josephavinash2022/josephavinash2022.github.io/main/files/02_retail_checkout.png" width="265" alt="FinPay Retail Checkout">
+  <img src="https://raw.githubusercontent.com/josephavinash2022/josephavinash2022.github.io/main/files/03_transaction_ledger.png" width="265" alt="FinPay Transaction Ledger">
 </p>
 
 ## 🧰 Tech stack
