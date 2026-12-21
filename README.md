@@ -18,7 +18,7 @@ I architect shift-left quality engineering frameworks, OWASP security regression
 
 | Project | What it demonstrates | Stack |
 |---|---|---|
-| [**AegisClear Core — Institutional Clearing & Cyber-Defense QE Platform**](https://github.com/josephavinash2022/aegisclear-qe-platform) | 100% original ISO-20022/ACH/FedNow/Wire clearing platform backed by **SQLite WAL ACID** integer-cent accounting, **SHA-256 hash-chained double-entry ledger**, **OFAC/BSA AML risk engine**, **live SIEM audit telemetry**, and **20/20 passing automated checks** (12 OWASP Cyber-Defense & SQL Integrity + 8 Playwright TS E2E, DOM-XSS, Multi-Role RBAC & WCAG 2.1 AA) with Jenkins CI/CD Security Gate | Python · SQLite WAL · Playwright · TypeScript · axe-core · OWASP · Jenkins |
+| [**AegisClear Core — Institutional Clearing & Cyber-Defense QE Platform**](https://github.com/josephavinash2022/aegisclear-qe-platform) | 100% original ISO-20022/ACH/FedNow/Wire clearing platform backed by **SQLite WAL ACID** integer-cent accounting, **SHA-256 hash-chained double-entry ledger**, **OFAC/BSA AML risk engine**, **live 8-control SIEM OWASP Self-Check**, and **24/24 passing automated checks** (16 OWASP Top-10 & API Security + SQL ACID + 8 Playwright TS E2E, DOM-XSS, Multi-Role RBAC & WCAG 2.1 AA) with Jenkins CI/CD Security Gate | Python · SQLite WAL · Playwright · TypeScript · axe-core · OWASP · Jenkins |
 | [**Senior QA Automation Portfolio**](https://josephavinash2022.github.io) | Responsive dark-navy engineering portfolio featuring AegisClear Core live screenshots, downloadable Security Gate PDF report, experience timeline, and resume | HTML5 · CSS3 · JavaScript · GitHub Pages |
 
 <p align="center">
