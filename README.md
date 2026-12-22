@@ -14,12 +14,13 @@ I architect shift-left quality engineering frameworks, OWASP security regression
 - **CI/CD & DevOps:** Jenkins Declarative Pipelines (unified JUnit + HTML Security Gate dashboards), GitHub Actions, Azure DevOps, Docker, Git
 - **Non-Functional Quality:** `@axe-core/playwright` WCAG 2.1 AA accessibility gates, k6 load/SLA verification, Allure & JUnit analytics
 
-## Flagship Industrial QE Project
+## Flagship Production AI & Industrial QE Projects
 
 | Project | What it demonstrates | Stack |
 |---|---|---|
+| [**rag-citation-engine v2.0 — Production Hybrid RAG & Citation Verification Platform (Live)**](https://rag-citation-engine.vercel.app) | 6-stage production RAG engine live on **Vercel Fluid Compute**: Query Intelligence, **SQLite WAL + FTS5 BM25** + Dense Cosine **Reciprocal Rank Fusion (k=60)**, **Cross-Feature MMR Reranker**, **PII/secret redaction**, **indirect prompt-injection neutralization**, **claim-by-claim numeric citation verification**, real-time **SSE streaming**, Prometheus `/metrics`, and a **12-case live CI Eval Gate** (`100%` Citation Validity, `100%` Claim Support, `100%` Abstention, `100%` Injection Defense) | Python 3.12 · FastAPI · Pydantic v2 · SQLite FTS5 · NumPy · SSE · Docker · Vercel |
 | [**AegisClear Core — Institutional Clearing, OWASP Cyber-Defense & Multi-Agent SDET Platform**](https://github.com/josephavinash2022/aegisclear-qe-platform) | 100% original ISO-20022/ACH/FedNow/Wire clearing engine backed by **SQLite WAL ACID**, **SHA-256 hash-chained ledger**, **OFAC/BSA AML**, **Multi-Agent SDET Governance** (`CLAUDE.md`, `.claude/` hooks/ownership, `core-broker/` Git worktrees, `tasks/board.md`, `.agent-runs/`, independent `eval-gate/`), and **30/30 passing automated checks** (`16` OWASP + `8` Playwright E2E/WCAG + `6` Broker/Hook Governance) + k6 SLA + Docker/Jenkins/GitHub Actions | Python · SQLite WAL · Playwright · TypeScript · OWASP · k6 · Docker · Jenkins |
-| [**Senior QA Automation Portfolio & Live Security Gate Report**](https://josephavinash2022.github.io) | Responsive dark-navy portfolio with interactive 6-tab AegisClear screenshot gallery, live hosted [Security Gate HTML Report](https://josephavinash2022.github.io/files/aegisclear-qa-security-report.html), PDF executive summary, and resume | HTML5 · CSS3 · JavaScript · GitHub Pages |
+| [**Senior QA & AI Engineering Portfolio + Live Security Gate Report**](https://josephavinash2022.github.io) | Responsive dark-navy portfolio showcasing both live `rag-citation-engine v2.0` and `AegisClear Core` interactive screenshot galleries, live hosted [Security Gate HTML Report](https://josephavinash2022.github.io/files/aegisclear-qa-security-report.html), PDF executive summary, and resume | HTML5 · CSS3 · JavaScript · GitHub Pages |
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/josephavinash2022/aegisclear-qe-platform/main/docs/screenshots/02_clearing_desk.png" width="265" alt="AegisClear Core Clearing Desk">
