@@ -4,6 +4,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/avinash-reddy-/"><img src="https://img.shields.io/badge/LinkedIn-Avinash%20Reddy-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://josephavinash2022.github.io"><img src="https://img.shields.io/badge/Portfolio-josephavinash2022.github.io-2563EB?logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://josephavinash2022.github.io/files/Avinash_Reddy_Yeruva_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-1A365D?logo=readthedocs&logoColor=white" alt="Resume PDF"></a>
   <img src="https://img.shields.io/badge/Location-Dallas%2C%20TX-555" alt="Location">
 </p>
 
@@ -19,13 +20,13 @@ I architect shift-left quality engineering frameworks, OWASP security regression
 | Project | What it demonstrates | Stack |
 |---|---|---|
 | [**rag-citation-engine v2.1 — Hybrid RAG, Citation & Cloud Security Platform (Live)**](https://rag-citation-engine.vercel.app) | 6-stage production RAG & security engine live on **Vercel Fluid Compute**: Query Intelligence, **SQLite WAL + FTS5 BM25** + Dense Cosine **RRF (k=60)**, **Cross-Feature MMR Reranker**, **PII/secret redaction**, **indirect prompt-injection neutralization**, **claim-by-claim numeric verification**, SSE streaming, **12-case CI Eval Gate (100% pass)**, and a live [**14-Control Cloud & OWASP LLM Security Audit (Grade A+ · 100/100)**](https://rag-citation-engine.vercel.app/v1/security/report.html) (zero-`unsafe-inline` CSP, Vercel Edge HSTS/COOP/CORP headers, `403` WAF exploit blocker, `413`/`405` DoS caps, SQLi/SSRF guards) | Python 3.12 · FastAPI · Pydantic v2 · SQLite FTS5 · OWASP LLM · Zero-Inline CSP · Vercel |
-| [**AegisClear Core — Institutional Clearing, OWASP Cyber-Defense & Multi-Agent SDET Platform**](https://github.com/josephavinash2022/aegisclear-qe-platform) | 100% original ISO-20022/ACH/FedNow/Wire clearing engine backed by **SQLite WAL ACID**, **SHA-256 hash-chained ledger**, **OFAC/BSA AML**, **Multi-Agent SDET Governance** (`CLAUDE.md`, `.claude/` hooks/ownership, `core-broker/` Git worktrees, `tasks/board.md`, `.agent-runs/`, independent `eval-gate/`), and **30/30 passing automated checks** (`16` OWASP + `8` Playwright E2E/WCAG + `6` Broker/Hook Governance) + k6 SLA + Docker/Jenkins/GitHub Actions | Python · SQLite WAL · Playwright · TypeScript · OWASP · k6 · Docker · Jenkins |
+| [**AegisClear Core — Institutional Clearing, OWASP Cyber-Defense & Multi-Agent SDET Platform**](https://github.com/josephavinash2022/Joseph_Challange) | 100% original ISO-20022/ACH/FedNow/Wire clearing engine backed by **SQLite WAL ACID**, **SHA-256 hash-chained ledger**, **OFAC/BSA AML**, **Multi-Agent SDET Governance** (`CLAUDE.md`, `.claude/` hooks/ownership, `core-broker/` Git worktrees, `tasks/board.md`, `.agent-runs/`, independent `eval-gate/`), and **30/30 passing automated checks** (`16` OWASP + `8` Playwright E2E/WCAG + `6` Broker/Hook Governance) + k6 SLA + Docker/Jenkins/GitHub Actions | Python · SQLite WAL · Playwright · TypeScript · OWASP · k6 · Docker · Jenkins |
 | [**Senior QA & AI Engineering Portfolio + Live Security Gate Reports**](https://josephavinash2022.github.io) | Responsive dark-navy portfolio showcasing both live `rag-citation-engine v2.1` (4-tab gallery + [Cloud Security Audit A+](https://rag-citation-engine.vercel.app/v1/security/report.html)) and `AegisClear Core` (6-tab gallery + [Security Gate HTML Report](https://josephavinash2022.github.io/files/aegisclear-qa-security-report.html)), PDF executive summary, and resume | HTML5 · CSS3 · JavaScript · GitHub Pages |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/josephavinash2022/aegisclear-qe-platform/main/docs/screenshots/02_clearing_desk.png" width="265" alt="AegisClear Core Clearing Desk">
-  <img src="https://raw.githubusercontent.com/josephavinash2022/aegisclear-qe-platform/main/docs/screenshots/03_hash_chain_ledger.png" width="265" alt="AegisClear SHA-256 Hash-Chained Double-Entry Ledger">
-  <img src="https://raw.githubusercontent.com/josephavinash2022/aegisclear-qe-platform/main/docs/screenshots/04_siem_security_log.png" width="265" alt="AegisClear Live SIEM OWASP Security Log">
+  <img src="https://raw.githubusercontent.com/josephavinash2022/Joseph_Challange/main/docs/screenshots/02_clearing_desk.png" width="265" alt="AegisClear Core Clearing Desk">
+  <img src="https://raw.githubusercontent.com/josephavinash2022/Joseph_Challange/main/docs/screenshots/03_hash_chain_ledger.png" width="265" alt="AegisClear SHA-256 Hash-Chained Double-Entry Ledger">
+  <img src="https://raw.githubusercontent.com/josephavinash2022/Joseph_Challange/main/docs/screenshots/04_siem_security_log.png" width="265" alt="AegisClear Live SIEM OWASP Security Log">
 </p>
 
 ## Core Stack
@@ -51,7 +52,7 @@ I architect shift-left quality engineering frameworks, OWASP security regression
 **PNC Bank** · Senior Quality Engineering Automation Engineer · *May 2026 – present* ·
 **Tailored Brands** · Quality Engineering Automation Engineer ·
 **BCBS, USA** · Senior QA Automation Engineer ·
-**Target** · Sr Software Development Engineer in Test (SDET) ·
+**Target** · Senior Software Development Engineer in Test (SDET) ·
 **Comerica Bank** · Software Development Engineer in Test (SDET) ·
 **Genpact** · Associate Software Engineer
 
